@@ -1,3 +1,5 @@
+> 本文件是 README 顶部「非官方快照镜像」声明的详细版，记录快照方式、一致性校验与注意事项。
+
 # 非官方快照镜像 · Unofficial snapshot mirror
 
 - **上游仓库 / Upstream**：https://github.com/ingriddaleusag-dotcom/koreplay-plugin-sdk

@@ -1,3 +1,14 @@
+> **⚠️ 非官方快照镜像 · Unofficial snapshot mirror**
+>
+> 本仓库是 [`ingriddaleusag-dotcom/koreplay-plugin-sdk`](https://github.com/ingriddaleusag-dotcom/koreplay-plugin-sdk) 的**非官方快照镜像**，由 [@fandouniuniune-prog](https://github.com/fandouniuniune-prog) 维护，**不是上游作者的官方发布渠道**。
+>
+> - **快照时点**：2026-12-23，对应上游 `main` 分支；共 295 个文件 / 197.5 MB（另新增本节声明与 `MIRROR-NOTICE.md`）。
+> - **不含 git 历史**：取快照时上游 `main` 的 tar.gz 快照解包后再在本地重新提交为单个 commit，提交 SHA 与上游不同。
+> - **内容一致性（已实测）**：`sdk/`、`gradle/plugin/`、`plugins/{demo,ssh,webpages}`、`dev-host/` 均与快照逐字节一致，未做任何改动。
+> - **不含任何签名材料**：仓库内没有任何私钥、`keystore.properties` 或签发凭据（上游本身也未包含）；插件的官方签发只能由上游维护者完成。
+> - **版权与许可**：版权归原作者，`LICENSE` 与 `NOTICE` 保持原样、未作修改。
+> - **获取官方版本**：请访问[上游仓库](https://github.com/ingriddaleusag-dotcom/koreplay-plugin-sdk)；快照细节见 [`MIRROR-NOTICE.md`](MIRROR-NOTICE.md)。
+
 # Koreplay 插件开发工程
 
 在 Android Studio 打开仓库根目录，选择 **dev-host**，按 Run 或 Debug。计算器和网页会出现在同一个调试应用里。日常开发只需要这个仓库、JDK 21 和 Android SDK Platform 37。调试包使用自己的应用 ID、数据和调试签名，可以与正式版并存。
